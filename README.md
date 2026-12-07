@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Mark Lorenz Barangan. Application security and full-stack development. I build it, then I try to break it."/>
-</div>
-
 <p align="center">
   <a href="https://www.linkedin.com/in/l9rinsishere/"><img src="https://img.shields.io/badge/LinkedIn-0B0F17?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
   <a href="https://l9rins-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0F17?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio"/></a>
@@ -17,12 +13,6 @@ Final-year BS IT student at Cebu Institute of Technology University (graduating 
 - **Security work:** pre-launch reviews, secrets scanning, access control, prompt-injection testing
 - **Next:** the ISC2 AI Security Certification pilot exam, January 2027
 - **Looking for:** application security, cloud security and SOC internships, in Cebu or remote
-
-### Case file
-
-<img src="./assets/case-file.svg" width="100%" alt="Case file: a secrets scan reported no leaks but had silently stopped at commit 16. A full re-scan found a hard-coded API key, which was rotated."/>
-
-A secrets scan of a client's production repository reported no leaks. It had silently stopped after 16 commits, because `git log` crashed partway through the history. Re-scanning every stored Git object turned up a hard-coded API key in old server code. The key was rotated, and the rate limit and production dependencies were verified before launch.
 
 ### Selected work
 
