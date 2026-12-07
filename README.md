@@ -1,10 +1,3 @@
-<p align="center">
-  <a href="https://www.linkedin.com/in/l9rinsishere/"><img src="https://img.shields.io/badge/LinkedIn-0B0F17?style=for-the-badge&logo=linkedin&logoColor=2DD4BF" alt="LinkedIn"/></a>
-  <a href="https://l9rins-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B0F17?style=for-the-badge&logo=vercel&logoColor=2DD4BF" alt="Portfolio"/></a>
-  <a href="mailto:marklorenzbarangan@gmail.com"><img src="https://img.shields.io/badge/Email-0B0F17?style=for-the-badge&logo=gmail&logoColor=2DD4BF" alt="Email"/></a>
-  <a href="https://tryhackme.com/p/lorenzbarangan112"><img src="https://img.shields.io/badge/TryHackMe-0B0F17?style=for-the-badge&logo=tryhackme&logoColor=2DD4BF" alt="TryHackMe"/></a>
-</p>
-
 ### About
 
 Final-year BS IT student at Cebu Institute of Technology University (graduating May 2027). I build full-stack products for real clients, then test them the way an attacker would. I'm aiming that at **application and cloud security**, backed by production work, not only labs.
@@ -78,18 +71,3 @@ Final-year BS IT student at Cebu Institute of Technology University (graduating 
 </td>
 </tr>
 </table>
-
-### Stack
-
-<img src="./assets/stack.svg" width="100%" alt="Stack. Secure: OWASP Top 10, access control, CSP and HSTS, secrets scanning, prompt-injection tests, Argon2id. Build: TypeScript, Node.js, NestJS, SvelteKit, React, Python, Java, Rust. Ship: AWS, Docker, nginx, PostgreSQL, Linux, Git."/>
-
-### Learning in public
-
-Events I've written up on LinkedIn:
-
-- **AWS Community Day Cebu 2026:** security, infrastructure and AI tracks
-- **Cloud Security Alliance AI Security Summit 2026:** model supply chains, agent memory, AI-assisted attackers
-- **DEVCON Cebu CyberSeries:** network security fundamentals and a hands-on routing workshop
-- **Microsoft Agent-a-thon (Architect track):** multi-agent orchestration and governance
-
-<img src="./assets/footer.svg" width="100%" alt="Build it. Break it. Fix it."/>
