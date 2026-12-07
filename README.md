@@ -54,7 +54,7 @@ Solo build and Demo Day finalist at the APAC Stellar Hackathon. A Soroban contra
 </td>
 <td width="50%" valign="top">
 
-### Clinic Records
+### Abella Clinic Records
 
 <img src="https://img.shields.io/badge/Code-private%20client%20work-555?style=flat-square" alt="Private client work"/> <img src="https://img.shields.io/badge/Status-in%20pilot-2ea44f?style=flat-square" alt="Status"/>
 
