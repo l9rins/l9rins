@@ -1,11 +1,4 @@
-### About
-
-Final-year BS IT student at Cebu Institute of Technology University (graduating May 2027). I build full-stack products for real clients, then test them the way an attacker would. I'm aiming that at **application and cloud security**, backed by production work, not only labs.
-
-- **Now:** freelance full-stack engineer for a Brisbane client network (four organizations), and building an offline patient-records system for a dental clinic
-- **Security work:** pre-launch reviews, secrets scanning, access control, prompt-injection testing
-- **Next:** the ISC2 AI Security Certification pilot exam, January 2027
-- **Looking for:** application security, cloud security and SOC internships, in Cebu or remote
+<img src="./assets/about.svg" width="100%" alt="About Mark Lorenz Barangan. I build it for real clients. Then I try to break it. Then I fix what I find. Final-year BS IT at Cebu Institute of Technology University, graduating May 2027. Now: freelance full-stack engineer for a Brisbane client network of four organizations, plus Abella Clinic Records. Security work: pre-launch reviews, secrets scanning, access control, prompt-injection testing. Next: ISC2 AI Security Certification pilot exam, January 2027. Looking for: application security, cloud security and SOC internships, in Cebu or remote."/>
 
 ### Selected work
 
