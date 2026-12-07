@@ -1,4 +1,13 @@
-<img src="./assets/about.svg" width="100%" alt="About Mark Lorenz Barangan. I build it for real clients. Then I try to break it. Then I fix what I find. Final-year BS IT at Cebu Institute of Technology University, graduating May 2027. Now: freelance full-stack engineer for a Brisbane client network of four organizations, plus Abella Clinic Records. Security work: pre-launch reviews, secrets scanning, access control, prompt-injection testing. Next: ISC2 AI Security Certification pilot exam, January 2027. Looking for: application security, cloud security and SOC internships, in Cebu or remote."/>
+### About
+
+> **Build it. Break it. Fix it.**
+
+I'm Mark, a final-year BS IT student at Cebu Institute of Technology – University, graduating May 2027. I build software for paying clients, then test it the way an attacker would and fix what I find before it ships. I'm aiming that at **application and cloud security**, backed by production work, not only labs.
+
+- **Building:** freelance full-stack engineer for a Brisbane client network of four organizations since 2025, plus Abella Clinic Records, a dental clinic's first digital records system, now in pilot
+- **Breaking:** pre-launch security reviews, secrets scanning, access-control fixes and prompt-injection testing on client and personal projects
+- **Next:** the ISC2 AI Security Certification pilot exam, January 2027
+- **Looking for:** application security, cloud security and SOC internships, in Cebu or remote
 
 ### Selected work
 
