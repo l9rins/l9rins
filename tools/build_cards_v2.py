@@ -424,7 +424,7 @@ def kapwafi():
 # ==================================================================== CLINIC
 def clinic():
     m = M(14)
-    b = head("", "", "Clinic Records", "Offline patient records for a dental clinic · RA 10173")
+    b = head("", "", "Abella Clinic Records", "Offline patient records for a dental clinic · RA 10173")
     bx, by, bw, bh = 180, 132, 304, 164
     # boundary with marching ants
     b += f'<rect x="{bx}" y="{by}" width="{bw}" height="{bh}" rx="12" fill="{GREEN}" fill-opacity=".035"/>'

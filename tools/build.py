@@ -422,7 +422,7 @@ def card_clinic():
     body = frame(CW, CH, "05  ·  PRIVACY BY DESIGN", "in pilot · real patients", glow=(0.9, 0.9), glow_color=GREEN,
                  title="Clinic records system: offline, built for the Data Privacy Act",
                  desc="Moving a dental clinic off paper with an offline, local-only records system. Patient data never leaves the clinic machine; access uses an Argon2id-hashed PIN; activity is audit-logged; input is validated.")
-    body += card_head("", "Clinic Records", "Offline patient records for a dental clinic · RA 10173")
+    body += card_head("", "Abella Clinic Records", "Offline patient records for a dental clinic · RA 10173")
     # paper stack fading into the system
     for i in range(3):
         k = a.show(0.2 + i * 0.25, 3.2 + i * 0.25, static=False)
